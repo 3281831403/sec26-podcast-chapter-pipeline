@@ -30,7 +30,7 @@ SEED = 8200
 
 PROFILES = {
     'small': {'rows': 240, 'queries': 120, 'query_ops': 249, 'ingest_ops': 6540,
-              'index_ops': 1008, 'bytes': 27990},
+              'index_ops': 1008, 'bytes': 28050},
     'large': {'rows': 480, 'queries': 240, 'query_ops': 483, 'ingest_ops': 12984,
               'index_ops': 2016, 'bytes': 55060},
     'tenfold': {'rows': 2400, 'queries': 1200, 'query_ops': 2426, 'ingest_ops': 65071,
